@@ -3,7 +3,7 @@ import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { userSchema } from "../schemas/userSchema";
 
-const defaultValues = { name: "", email: "", age: "" };
+const defaultValues = { name: "", email: "", age: "", address: "" };
 
 export const useUserForm = ({ selectedUser, onSave, onCancel }) => {
     const {
@@ -22,6 +22,7 @@ export const useUserForm = ({ selectedUser, onSave, onCancel }) => {
                 name: selectedUser.name,
                 email: selectedUser.email,
                 age: selectedUser.age,
+                address: selectedUser.address ?? "",
             });
         } else {
             reset(defaultValues);

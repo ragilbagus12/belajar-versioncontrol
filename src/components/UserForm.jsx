@@ -37,6 +37,17 @@ const UserForm = ({ selectedUser, onSave, onCancel }) => {
           {errors.age && <p className="text-red-500 text-sm mt-1">{errors.age.message}</p>}
         </div>
 
+        <div>
+          <label className="block text-sm font-medium mb-1">Asal Kota</label>
+          <input 
+            type="text" 
+            {...register("address")}
+            placeholder="Ponorogo"
+            className="w-full border border-gray-300 rounded px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500"
+          />
+          {errors.address && <p className="text-red-500 text-sm mt-1">{errors.address.message}</p>}
+        </div>
+
         <div className="flex gap-2">
           <button
             type="submit"

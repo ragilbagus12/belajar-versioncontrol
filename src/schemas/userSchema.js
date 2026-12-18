@@ -11,4 +11,10 @@ export const userSchema = z.object({
         .coerce.number()
         .min(1, "Umur wajib diisi")
         .max(100, "Umur tidak valid"),
+    
+    address: z
+        .string()
+        .trim()
+        .min(5, "Alamat minimal 5 Karakter")
+        .max(200, "Alamat maksimal 200 karakter")
 });
