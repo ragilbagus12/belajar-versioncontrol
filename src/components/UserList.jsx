@@ -12,6 +12,9 @@ const UserList = ({ users, onEdit, onDelete }) => {
             <p className="text-sm text-gray-500">
               {user.email} · {user.age} tahun
             </p>
+            <p className="text-sm font-medium text-gray-500">
+              {user.address || "-"}
+            </p>
           </div>
 
           <div className="flex gap-2">
@@ -22,7 +25,7 @@ const UserList = ({ users, onEdit, onDelete }) => {
               Edit
             </button>
             <button
-              onClick={() => onDelete(user.id)} // kirim id user untuk dihapus
+              onClick={() => onDelete(user.id)} 
               className="bg-red-500 text-white font-medium cursor-pointer px-3 py-1 rounded hover:bg-red-600"
             >
               Hapus
